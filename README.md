@@ -16,6 +16,8 @@
 
 این پروژه از [stm32-data](https://github.com/embassy-rs/stm32-data) الهام گرفته است. به‌دلیل محدودیت مستندات و ابزارهای WCH، بخشی از تعریف تراشه‌ها به‌صورت دستی نگهداری می‌شود. همچنین برای کاهش تکرار داده‌ها از سازوکار include و فایل‌های مجزای خانواده‌های مختلف استفاده شده است.
 
+<p align="center"><img src="Images/GitHub-Assets/MES-Project-Card.svg" width="100%" alt="نمای کلی پروژه CH32-MetaPAC و داده‌های تراشه‌های WCH"></p>
+
 **محل اصلی مشارکت:** تمام Issueها و Pull Requestهای مربوط به داده‌ها باید در مخزن [ch32-rs/ch32-data](https://github.com/ch32-rs/ch32-data) ثبت شوند، نه در مخزن خروجی/nightly متاپک.
 
 ## منابع داده
@@ -28,6 +30,8 @@
 برای بررسی تعریف Peripheralها، دیتاشیت و کدهای نمونه EVT باید هم‌زمان بررسی شوند. استفاده از جدیدترین نسخه دیتاشیت ضروری است؛ گاهی نسخه چینی مستندات WCH جدیدتر از نسخه انگلیسی است.
 
 ## خانواده‌های میکروکنترلر تحت پوشش
+
+<p align="center"><img src="Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="خانواده‌های میکروکنترلر پشتیبانی‌شده در CH32-MetaPAC"></p>
 
 ### خانواده‌های RISC-V
 
@@ -89,6 +93,8 @@
 | V4J | RV32IMAC، دارای I-Cache و XW |
 
 قابلیت‌های واقعی هر هسته باید با مستندات همان تراشه تطبیق داده شوند.
+
+<p align="center"><img src="Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="وضعیت و منابع توسعه پروژه CH32-MetaPAC"></p>
 
 ## حداقل نسخه Rust
 
